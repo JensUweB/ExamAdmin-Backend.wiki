@@ -2,7 +2,7 @@
 
 ## Module Overview
 * Auth Module
-* User Module
+* [User Module](User Module)
 * MartialArts Module
 * Club Module
 * UmbrellaAssociation Module
